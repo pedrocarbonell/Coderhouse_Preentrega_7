@@ -15,7 +15,7 @@ class PriceFindings(BaseModel):
 
 
 def coerce_price(p) -> PriceFindings:
-    """Normaliza PriceFindings o dict (incl. envelope lc/kwargs del checkpointer)."""
+    """Necesario para cuando vuelve de HITL, lo toma desde el Redis"""
     if isinstance(p, PriceFindings):
         return p
     if isinstance(p, dict):
