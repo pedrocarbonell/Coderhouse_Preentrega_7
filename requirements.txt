@@ -1,0 +1,11 @@
+langgraph
+langgraph-checkpoint-redis
+langchain-openai
+langchain-tavily
+langchain
+python-dotenv
+fastapi
+uvicorn
+redis
+arize-phoenix-otel
+openinference-instrumentation-langchain
